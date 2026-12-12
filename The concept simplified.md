@@ -1,6 +1,6 @@
 # The Euclidean Life Framework (ELF)
 
-A practical, plain-English guide to managing your time, energy, and priorities without burning out or lying to yourself about what fits in a day.
+A practical guide to managing your time, energy, and priorities without burning out or lying to yourself about what fits in a day.
 
 ---
 
